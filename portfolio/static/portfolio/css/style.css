@@ -271,7 +271,7 @@ body{background:
     border-radius: 14px;
     background: #fff;
     color: #16111a;
-    box-shadow: none;
+    box-shadow: 1px solid black;
     transition: .3s;
 }
 
