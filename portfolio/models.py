@@ -23,28 +23,6 @@ class SiteSettings(models.Model):
         ("purple", "Royal Purple"),
         ("orange", "Sunset Orange"),
         ("pink", "Rose Pink"),
-
-        # Additional Colors
-        ("teal", "Teal"),
-        ("cyan", "Electric Cyan"),
-        ("indigo", "Deep Indigo"),
-        ("violet", "Soft Violet"),
-        ("magenta", "Magenta"),
-        ("coral", "Coral"),
-        ("gold", "Luxury Gold"),
-        ("silver", "Metallic Silver"),
-        ("brown", "Chocolate Brown"),
-        ("black", "Pure Black"),
-        ("white", "Pure White"),
-        ("navy", "Midnight Navy"),
-        ("mint", "Fresh Mint"),
-        ("lavender", "Lavender"),
-        ("peach", "Soft Peach"),
-        ("lime", "Neon Lime"),
-        ("burgundy", "Burgundy"),
-        ("rose", "Dusty Rose"),
-        ("slate", "Slate Gray"),
-        ("bronze", "Bronze"),
     ]
     # Branding / theme
     site_title = models.CharField(max_length=100, default="Charlotte | Frontend Developer")
