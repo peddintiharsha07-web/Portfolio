@@ -100,7 +100,7 @@ class TypingText(models.Model):
 
 
 class SocialLink(models.Model):
-    PLATFORMS = [("instagram", "Instagram"), ("tiktok", "TikTok"), ("github", "GitHub"),
+    PLATFORMS = [("instagram", "Instagram"), ("tiktok", "TikTok"), ("whatsapp","whatsapp"), ("github", "GitHub"),
                  ("youtube", "YouTube"), ("linkedin", "LinkedIn"), ("twitter-x", "X / Twitter"),
                  ("facebook", "Facebook"), ("dribbble", "Dribbble"), ("behance", "Behance")]
     platform = models.CharField(max_length=20, choices=PLATFORMS)
