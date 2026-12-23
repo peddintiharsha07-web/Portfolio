@@ -9,17 +9,43 @@ from .validators import validate_behance_url, validate_figma_url, validate_http_
 
 class SiteSettings(models.Model):
     """Single record that controls all the text, images and theme of the site."""
-    MODES = [("dark", "Dark"), ("light", "Light")]
-    COLORS = [("red", "Crimson Red"), ("blue", "Ocean Blue"), ("green", "Emerald Green"), ("yellow", "Sunshine Yellow"),
-              ("purple", "Royal Purple"), ("orange", "Sunset Orange"), ("pink", "Rose Pink"), ("teal", "Tropical Teal"),
-    ("cyan", "Electric Cyan"),
-    ("indigo", "Midnight Indigo"),
-    ("brown", "Chocolate Brown"),
-    ("gray", "Slate Gray"),
-    ("gold", "Golden Amber"),
-    ("black", "Charcoal Black"),
-    ("white", "Ivory White")]
 
+    MODES = [
+        ("dark", "Dark"),
+        ("light", "Light"),
+    ]
+
+    COLORS = [
+        ("red", "Crimson Red"),
+        ("blue", "Ocean Blue"),
+        ("green", "Emerald Green"),
+        ("yellow", "Sunshine Yellow"),
+        ("purple", "Royal Purple"),
+        ("orange", "Sunset Orange"),
+        ("pink", "Rose Pink"),
+
+        # Additional Colors
+        ("teal", "Teal"),
+        ("cyan", "Electric Cyan"),
+        ("indigo", "Deep Indigo"),
+        ("violet", "Soft Violet"),
+        ("magenta", "Magenta"),
+        ("coral", "Coral"),
+        ("gold", "Luxury Gold"),
+        ("silver", "Metallic Silver"),
+        ("brown", "Chocolate Brown"),
+        ("black", "Pure Black"),
+        ("white", "Pure White"),
+        ("navy", "Midnight Navy"),
+        ("mint", "Fresh Mint"),
+        ("lavender", "Lavender"),
+        ("peach", "Soft Peach"),
+        ("lime", "Neon Lime"),
+        ("burgundy", "Burgundy"),
+        ("rose", "Dusty Rose"),
+        ("slate", "Slate Gray"),
+        ("bronze", "Bronze"),
+    ]
     # Branding / theme
     site_title = models.CharField(max_length=100, default="Charlotte | Frontend Developer")
     logo_text = models.CharField(max_length=6, default="PH", help_text="Short letters shown in the logo")
