@@ -11,7 +11,14 @@ class SiteSettings(models.Model):
     """Single record that controls all the text, images and theme of the site."""
     MODES = [("dark", "Dark"), ("light", "Light")]
     COLORS = [("red", "Crimson Red"), ("blue", "Ocean Blue"), ("green", "Emerald Green"), ("yellow", "Sunshine Yellow"),
-              ("purple", "Royal Purple"), ("orange", "Sunset Orange"), ("pink", "Rose Pink")]
+              ("purple", "Royal Purple"), ("orange", "Sunset Orange"), ("pink", "Rose Pink"), ("teal", "Tropical Teal"),
+    ("cyan", "Electric Cyan"),
+    ("indigo", "Midnight Indigo"),
+    ("brown", "Chocolate Brown"),
+    ("gray", "Slate Gray"),
+    ("gold", "Golden Amber"),
+    ("black", "Charcoal Black"),
+    ("white", "Ivory White")]
 
     # Branding / theme
     site_title = models.CharField(max_length=100, default="Charlotte | Frontend Developer")
